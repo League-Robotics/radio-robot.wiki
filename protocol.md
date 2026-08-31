@@ -1,9 +1,8 @@
----
-title: Protocol & Commands
-blurb: The protocol v2 wire format and the most-used command verbs at a glance.
-order: 30
-tags: [protocol, commands, serial, radio]
----
+# Protocol & Commands
+
+> The protocol v2 wire format and the most-used command verbs at a glance.
+
+<!-- meta: {"order":30,"tags":["protocol","commands","serial","radio"]} -->
 
 # Protocol & Commands
 

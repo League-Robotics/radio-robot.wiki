@@ -1,9 +1,8 @@
----
-title: Getting Started
-blurb: Set up the toolchain, build the firmware, flash the robot, and run the test suite.
-order: 20
-tags: [build, deploy, testing]
----
+# Getting Started
+
+> Set up the toolchain, build the firmware, flash the robot, and run the test suite.
+
+<!-- meta: {"order":20,"tags":["build","deploy","testing"]} -->
 
 # Getting Started
 

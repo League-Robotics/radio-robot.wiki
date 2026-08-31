@@ -1,9 +1,8 @@
----
-title: Overview
-blurb: What the radio-robot is, how the firmware and host fit together, and where to dig deeper.
-order: 10
-tags: [robot, firmware, microbit, nezha]
----
+# Overview
+
+> What the radio-robot is, how the firmware and host fit together, and where to dig deeper.
+
+<!-- meta: {"order":10,"tags":["robot","firmware","microbit","nezha"]} -->
 
 # Radio Robot
 
